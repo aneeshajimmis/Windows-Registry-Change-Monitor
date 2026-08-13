@@ -1,0 +1,59 @@
+{
+    "suspicious_path_keywords": [
+        "\\AppData\\",
+        "\\Temp\\",
+        "\\Downloads\\"
+    ],
+
+    "suspicious_extensions": [
+        ".exe",
+        ".scr",
+        ".bat",
+        ".cmd",
+        ".ps1",
+        ".vbs",
+        ".vbe",
+        ".js",
+        ".jse"
+    ],
+
+    "suspicious_interpreters": [
+        "cmd.exe",
+        "powershell.exe",
+        "pwsh.exe",
+        "wscript.exe",
+        "cscript.exe"
+    ],
+
+    "sensitive_registry_keywords": [
+        "Windows Defender",
+        "Windows Defender Firewall",
+        "Firewall",
+        "UAC",
+        "SecurityHealth"
+    ],
+
+    "security_registry_paths": [
+        "Windows Defender",
+        "Windows Defender Firewall",
+        "Firewall",
+        "UAC",
+        "SecurityHealth"
+    ],
+
+    "shell_replacement_keywords": [
+        "Winlogon\\Shell",
+        "Winlogon\\Userinit",
+        "Explorer.exe"
+    ],
+
+    "trusted_applications": [
+        "OneDrive.exe",
+        "lync.exe",
+        "msedge.exe",
+        "chrome.exe",
+        "SecurityHealthSystray.exe",
+        "RtkAudUService64.exe",
+        "WavesSvc64.exe"
+    ]
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+
+# Generated runtime data
+data/alerts.log
+data/registry_changes.log
+data/registry_report.json
+data/monitor_state.json
+
+# Local baseline
+# Keep baseline.json locally because it represents the trusted
+# registry snapshot for the monitoring environment.
+# Uncomment the following line if the baseline should not be committed:
+# data/baseline.json
+
+# OS files
+.DS_Store
+Thumbs.db

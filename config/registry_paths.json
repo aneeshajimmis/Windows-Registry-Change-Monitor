@@ -1,0 +1,20 @@
+{
+    "autorun_keys": [
+        {
+            "root": "HKCU",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run"
+        },
+        {
+            "root": "HKCU",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce"
+        },
+        {
+            "root": "HKLM",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run"
+        },
+        {
+            "root": "HKLM",
+            "path": "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce"
+        }
+    ]
+}

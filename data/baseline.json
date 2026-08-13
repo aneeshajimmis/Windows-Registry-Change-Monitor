@@ -1,0 +1,58 @@
+{
+    "created_at": "2026-08-13T12:59:10.632303",
+    "integrity_hash": "ede0c3a01a34e8494c9cc7e66005177c8182d381a7baed407eda4f46f7d5becb",
+    "registry": {
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+            "OneDrive": {
+                "data": "\"C:\\Users\\sajo\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe\" /background",
+                "type": 1
+            },
+            "Lync": {
+                "data": "\"C:\\Program Files\\Microsoft Office\\root\\Office16\\lync.exe\" /fromrunkey",
+                "type": 1
+            },
+            "MicrosoftEdgeAutoLaunch_F1060599DBF025569E4103588E3CF900": {
+                "data": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start",
+                "type": 1
+            },
+            "GoogleChromeAutoLaunch_73FB66E24E7BF605D4BBF53771AA1BC9": {
+                "data": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --no-startup-window /prefetch:5",
+                "type": 1
+            }
+        },
+        "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {
+            "Delete Cached Update Binary": {
+                "data": "C:\\WINDOWS\\system32\\cmd.exe /q /c del /q \"C:\\Users\\sajo\\AppData\\Local\\Microsoft\\OneDrive\\Update\\OneDriveSetup.exe\"",
+                "type": 1
+            },
+            "Delete Cached Standalone Update Binary": {
+                "data": "C:\\WINDOWS\\system32\\cmd.exe /q /c del /q \"C:\\Users\\sajo\\AppData\\Local\\Microsoft\\OneDrive\\StandaloneUpdater\\OneDriveSetup.exe\"",
+                "type": 1
+            },
+            "Uninstall 26.108.0607.0002": {
+                "data": "C:\\WINDOWS\\system32\\cmd.exe /q /c rmdir /s /q \"C:\\Users\\sajo\\AppData\\Local\\Microsoft\\OneDrive\\26.108.0607.0002\"",
+                "type": 1
+            }
+        },
+        "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+            "SecurityHealth": {
+                "data": "%windir%\\system32\\SecurityHealthSystray.exe",
+                "type": 2
+            },
+            "RtkAudUService": {
+                "data": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_434f4faf6aa034b3\\RtkAudUService64.exe\" -background",
+                "type": 1
+            },
+            "WavesSvc": {
+                "data": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\wavesapo10de.inf_amd64_9a0be44bd2f8b94a\\WavesSvc64.exe\" -Jack",
+                "type": 1
+            }
+        },
+        "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {
+            "msedge_cleanup_{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}": {
+                "data": "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\151.0.4129.78\\Installer\\setup.exe\" --msedgewebview --delete-old-versions --system-level --verbose-logging --on-logon",
+                "type": 1
+            }
+        }
+    }
+}
